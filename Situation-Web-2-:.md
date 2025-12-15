@@ -18,3 +18,20 @@ Les rapports indiquent que la dernière modification apportée au serveur web co
   * Pour le serveur WWW on utilise la commande "apache2ctl start" pour le lancer.
 
 <img width="1850" height="870" alt="labo" src="https://github.com/user-attachments/assets/c8f2a14b-e039-4902-af05-ce780946cb4f" />
+
+* Pour vérifier le problème, j'ouvre la console du DIRECTION et j'utilise la commande "links http://www.woodytoys.lab" et nous remarquons que nous n'avons pas accès a la page web.
+
+## 2. Collecte des symptômes
+### Liste des outils :
+* ps -A
+* netstat -nltpu
+* links
+* Wireshark
+* nano
+
+
+
+## 3. Identification et description du problème
+
+
+## 4. Proposition de solution
