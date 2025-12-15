@@ -29,6 +29,8 @@ Les rapports indiquent que la dernière modification apportée au serveur web co
 * Wireshark
 * nano
 
+### Analyse du trafic :
+Pour commencer, je lance une capture Wireshark pour pouvoir analyser le trafic sur 
 
 
 ## 3. Identification et description du problème
