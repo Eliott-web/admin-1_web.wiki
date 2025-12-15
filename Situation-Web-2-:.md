@@ -17,7 +17,7 @@ Les rapports indiquent que la dernière modification apportée au serveur web co
   * Pour le serveur SOA on utilise la commande "named -g" pour le lancer.
   * Pour le serveur WWW on utilise la commande "apache2ctl start" pour le lancer.
 
-<img width="720" height="144" alt="labo" src="https://github.com/user-attachments/assets/c8f2a14b-e039-4902-af05-ce780946cb4f" />
+<img width="1080" height="1080" alt="labo" src="https://github.com/user-attachments/assets/c8f2a14b-e039-4902-af05-ce780946cb4f" />
 
 * Pour vérifier le problème, j'ouvre la console du DIRECTION et j'utilise la commande "links http://www.woodytoys.lab" et nous remarquons que nous n'avons pas accès a la page web.
 
