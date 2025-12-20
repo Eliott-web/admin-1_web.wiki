@@ -47,6 +47,39 @@ Maintenant, je vais essayer de relancer le site mais en précisant le chemin d'a
 
 Nous pouvons voir que sur la tram 6 que nous avons une erreur ```404``` donc nous pouvons remarquer que Apache n'arrive pas à trouver le fichier HTML du site.
 ## 3. Identification et description du problème
+Au début, on aurait pu penser que c'était un problème de Virtual Host de ```www.woodytoys.lab```. Pour vérifier, nous allons accéder au fichier de configuration grâce à la commande ```nano /etc/apache2/sites-avaible/www.woodytoys.lab.conf```.  
+```
+<VirtualHost *:80>
+        ServerName www.woodytoys.lab
 
+        ServerAdmin webmaster@localhost
+        DocumentRoot /var/www/html/www
+        DirectoryIndex home.html
+
+        ErrorLog ${APACHE_LOG_DIR}/www/error.log
+        CustomLog ${APACHE_LOG_DIR}/www/access.log combined
+</VirtualHost>
+```
+Nous pouvons constater que le numéro de port (```80```) est correcte, donc maintenant je vais me pencher sur ma deuxième hypotèse qui était le mauvais référencement de chemin d'accès. Pour cela, je vais aller dans le dossier : ```DocumentRoot``` (```cd /var/www/html/www```).  
+Une fois dans le dossier, nous utiliser la commande ```ls``` pour voir les différents fichiers qui se trouve dans le dossier.  
+```index.html``` est le seul fichier qui s'y trouve. Mais nous pouvons remarquer qu'il n'y a même pas le fichier ```home.html``` qui était cité dans le configuration du Virtual Host.
 
 ## 4. Proposition de solution
+Pour règler le problème d'accès au fichier, je vais changer dans la configuration du Virtual Host le ```home.html``` par ```index.html``` car c'est le seul fichier qui était présent dans le ```DocumentRoot```.  
+```
+<VirtualHost *:80>
+        ServerName www.woodytoys.lab
+
+        ServerAdmin webmaster@localhost
+        DocumentRoot /var/www/html/www
+        DirectoryIndex index.html
+
+        ErrorLog ${APACHE_LOG_DIR}/www/error.log
+        CustomLog ${APACHE_LOG_DIR}/www/access.log combined
+</VirtualHost>
+```
+On aurait pu trouver la solution plus tôt car quand j'ai référencé le bon chemin de fichier en mettant ```/index.html```, nous avyons eu accès a la page.  
+
+Pour vérifier si le problème est bien résolu, je vais relancer Apache2 avec la commande ```apache2ctl restart``` et réessayer la commande ```links http://www.woodytoys.lab```.
+<img width="1634" height="1158" alt="index" src="https://github.com/user-attachments/assets/9474d21e-99b2-4f74-97d3-3717038509aa" />
+Voilà le problème est résolu, nous pouvons avoir accès à la page ```www.woodytoys.lab```
