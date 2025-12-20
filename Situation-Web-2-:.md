@@ -35,12 +35,17 @@ Une fois la capture lancé je réessaie de me connecter au site Woodytoys avec l
 <img width="1440" height="720" alt="wireshark" src="https://github.com/user-attachments/assets/3be28aa2-8839-4b53-843c-454627815d88" />
 
 Je vais vérifier que Apache écoute le bon port. Pour ce faire, je vais utiliser la commande ```netstat -nltpu``` pour afficher les port écouter.
-<img width="1641" height="271" alt="netstat" src="https://github.com/user-attachments/assets/2711f9f2-3973-4687-80b9-ff3f1eecc572" />  
+```
+root@www:/# netstat -nltpu
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
+tcp6       0      0 :::80                   :::*                    LISTEN      979/apache2   
+```
 Ici le seul port écouté est le port 80 qui est le port par défau pour le protocole HTTP.  
 
 Maintenant, je vais essayer de relancer le site mais en précisant le chemin d'accès via à la commande ```links http://www.woodytoys.lab/index.index.html```. Cette fois j'ai bien accès a la page. Donc nous pouvons être sur que c'est un problème avec les chemin d'accès.
 
-Nous pouvons voir que sur la tram 6 que nous avons une erreur 404 donc nous pouvons remarquer que Apache n'arrive pas à trouver le fichier HTML du site.
+Nous pouvons voir que sur la tram 6 que nous avons une erreur ```404``` donc nous pouvons remarquer que Apache n'arrive pas à trouver le fichier HTML du site.
 ## 3. Identification et description du problème
 
 
