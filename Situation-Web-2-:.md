@@ -81,5 +81,5 @@ Pour règler le problème d'accès au fichier, je vais changer dans la configura
 On aurait pu trouver la solution plus tôt car quand j'ai référencé le bon chemin de fichier en mettant ```/index.html```, nous avyons eu accès a la page.  
 
 Pour vérifier si le problème est bien résolu, je vais relancer Apache2 avec la commande ```apache2ctl restart``` et réessayer la commande ```links http://www.woodytoys.lab```.
-<img width="1634" height="1158" alt="index" src="https://github.com/user-attachments/assets/9474d21e-99b2-4f74-97d3-3717038509aa" />
+<img width="1440" height="720" alt="index" src="https://github.com/user-attachments/assets/9474d21e-99b2-4f74-97d3-3717038509aa" />
 Voilà le problème est résolu, nous pouvons avoir accès à la page ```www.woodytoys.lab```
