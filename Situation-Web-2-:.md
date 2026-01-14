@@ -1,6 +1,6 @@
 # Troubleshooting WEB
 * Auteur(s) : Sauvenière Eliott
-* Date : 20 décembre 2025
+* Date : 14 janvier 2026
 * Usage des IAG : Pour l'orthographe.
 
 ## 1. Bug Report
@@ -20,6 +20,8 @@ Les rapports indiquent que la dernière modification apportée au serveur web co
 <img width="720" height="480" alt="labo" src="https://github.com/user-attachments/assets/b2f53ee8-d09c-4026-92f1-67b03f04a0e8" />
 
 * Pour vérifier le problème, j'ouvre la console du DIRECTION et j'utilise la commande "links http://www.woodytoys.lab" et nous remarquons que nous n'avons pas accès a la page web.
+
+<img width="1630" height="335" alt="www" src="https://github.com/user-attachments/assets/c564722b-3bcb-4e53-842b-465a94a6a528" />
 
 ## 2. Collecte des symptômes
 ### Liste des outils :
